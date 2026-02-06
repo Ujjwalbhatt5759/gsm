@@ -1,14 +1,58 @@
+/* ============================= */
+/* GLOBAL THEME VARIABLES */
+/* ============================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-color: #ffffff;
+  --text-color: #111827;
+
+  --card-bg: #ffffff;
+  --card-border: rgba(0, 0, 0, 0.08);
+
+  --input-bg: #ffffff;
+  --input-border: #d1d5db;
+  --input-text: #111827;
+  --placeholder: rgba(0, 0, 0, 0.4);
+
+  --table-header-bg: #f8f9fc;
+  --table-header-text: #374151;
+  --table-row-hover: rgba(74, 108, 247, 0.06);
+
+  --dropdown-bg: #ffffff;
+  --dropdown-hover: rgba(74, 108, 247, 0.12);
+
+  --danger-color: #ff4d4f;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ============================= */
+/* DARK THEME VARIABLES */
+/* ============================= */
+
+body.dark {
+  --bg-color: #0f172a;
+  --text-color: #f9fafb;
+
+  --card-bg: #1e293b;
+  --card-border: rgba(255, 255, 255, 0.08);
+
+  --input-bg: #0f172a;
+  --input-border: rgba(255, 255, 255, 0.15);
+  --input-text: #f9fafb;
+  --placeholder: rgba(255, 255, 255, 0.4);
+
+  --table-header-bg: #111827;
+  --table-header-text: #cbd5e1;
+  --table-row-hover: rgba(74, 108, 247, 0.15);
+
+  --dropdown-bg: #111827;
+  --dropdown-hover: rgba(74, 108, 247, 0.25);
+
+  --danger-color: #ff6b6b;
 }
+
+/* ============================= */
+/* BASE GLOBAL STYLES */
+/* ============================= */
 
 html,
 body {
@@ -17,9 +61,11 @@ body {
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Inter", Arial, sans-serif;
+
+  transition: background 0.4s ease, color 0.4s ease;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -35,8 +81,36 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+/* ============================= */
+/* TOGGLE BUTTON */
+/* ============================= */
+
+.theme-toggle-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.1);
+}
+
+.icon {
+  font-size: 20px;
+  transition: transform 0.8s ease;
+}
+
+.icon.rotate {
+  transform: rotate(360deg);
 }

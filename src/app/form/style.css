@@ -1,0 +1,172 @@
+/* ============================= */
+/* FORM + TABLE UI (Theme Ready) */
+/* ============================= */
+
+/* Page Background */
+.form-section {
+  background: var(--bg-color);
+  min-height: 100vh;
+  padding: 50px 0;
+  font-family: "Inter", sans-serif;
+}
+
+/* Card Style (Form + Table) */
+.form-row,
+.table-form-container {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid var(--card-border);
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+/* Form Labels */
+.form-group label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: var(--text-color);
+}
+
+/* Inputs */
+.form-control {
+  background: var(--input-bg);
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--input-border);
+  font-size: 14px;
+  color: var(--input-text);
+  transition: 0.2s ease-in-out;
+}
+
+.form-control::placeholder {
+  color: var(--placeholder);
+}
+
+.form-control:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.25);
+  outline: none;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  font-size: 14px;
+  padding: 10px;
+  font-weight: 600;
+}
+
+.light .form-row h4 {color: #000000;}
+.dark .form-row h4 {color: #ffffff;}
+
+.light .table-form-container h4 {color: #000000;}
+.dark .table-form-container h4 {color: #ffffff;}
+
+/* ============================= */
+/* TABLE DESIGN */
+/* ============================= */
+
+/* Scroll Only Table Body */
+.table-responsive {
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+/* Hide scrollbar */
+.table-responsive::-webkit-scrollbar {
+  display: none;
+}
+
+/* Table Full Width */
+.table-form {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* Sticky Header */
+.table-form thead th {
+  position: sticky;
+  top: 0;
+  background: var(--table-header-bg);
+  z-index: 10;
+
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--table-header-text);
+
+  padding: 14px 10px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+/* Table Body Cells */
+.table-form tbody td {
+  font-size: 14px;
+  padding: 14px 10px;
+  color: var(--text-color);
+  border-bottom: 1px solid var(--card-border);
+  /* vertical-align: top; */
+}
+
+/* Row Hover Effect */
+.table-form tbody tr:hover {
+  background: var(--table-row-hover);
+  transition: 0.2s ease-in-out;
+}
+
+/* Action Column Center */
+.table-form tbody td:last-child {
+  text-align: center;
+}
+
+/* ============================= */
+/* DROPDOWN ACTION MENU */
+/* ============================= */
+
+.dropdown-toggle {
+  font-size: 20px;
+  padding: 4px 8px;
+  border: none !important;
+  background: transparent !important;
+}
+
+.dropdown-toggle::after {
+  display: none;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  background: var(--dropdown-bg);
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  padding: 6px;
+  min-width: 140px;
+  box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Dropdown Item */
+.dropdown-item {
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.dropdown-item:hover {
+  background: var(--dropdown-hover);
+}
+
+/* ============================= */
+/* ERROR TEXT */
+/* ============================= */
+
+.text-danger {
+  font-size: 12px;
+  margin-top: 4px;
+  /* display: block; */
+  color: var(--danger-color) !important;
+}
